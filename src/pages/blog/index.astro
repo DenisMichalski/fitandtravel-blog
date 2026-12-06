@@ -7,6 +7,15 @@ const posts = (await getCollection("blog")).sort(
     (a, b) => b.data.date.getTime() - a.data.date.getTime(),
 );
 
+const recommendedIds = [
+    "top-5-fitness-gadgets-fuer-unterwegs",
+    "meine-travel-essentials",
+    "handgepaeck-essentials",
+];
+const recommendedPosts = recommendedIds.flatMap((id) =>
+    posts.filter((post) => post.id.replace(/\.md$/, "") === id),
+);
+
 const preferredCategoryOrder = ["Fitness", "Reisen", "Gear & Essentials"];
 const availableCategories = new Set(posts.map((post) => post.data.category));
 const categories = preferredCategoryOrder.filter((category) =>
@@ -38,6 +47,29 @@ const categories = preferredCategoryOrder.filter((category) =>
                 </p>
             </header>
 
+            {recommendedPosts.length > 0 && (
+                <section class="mb-12" aria-labelledby="recommended-guides">
+                    <div class="mb-5">
+                        <p class="text-sm font-semibold text-blue-700 dark:text-blue-400">Kaufberatung &amp; Ausrüstung</p>
+                        <h2 id="recommended-guides" class="mt-1 text-2xl font-bold text-slate-900 dark:text-white">Empfehlungen für deine nächste Reise</h2>
+                        <p class="mt-2 text-slate-600 dark:text-slate-300">Praktische Guides mit konkreten Produktempfehlungen und Tipps für die Auswahl. Die Artikel enthalten Affiliate-Links.</p>
+                    </div>
+                    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                        {recommendedPosts.map((post) => (
+                            <a href={`/blog/${post.id.replace(/\.md$/, "")}/`} class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:border-blue-500 hover:shadow-lg dark:border-slate-700 dark:bg-slate-800">
+                                <img src={post.data.image} alt="" class="h-40 w-full object-cover" loading="lazy" />
+                                <div class="flex flex-1 flex-col p-5">
+                                    <h3 class="text-lg font-bold text-slate-900 group-hover:text-blue-700 dark:text-white dark:group-hover:text-blue-400">{post.data.title}</h3>
+                                    <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">{post.data.summary}</p>
+                                    <span class="mt-4 font-semibold text-blue-700 dark:text-blue-400">Zur Kaufberatung →</span>
+                                </div>
+                            </a>
+                        ))}
+                    </div>
+                </section>
+            )}
+
+            <h2 class="mb-5 text-center text-2xl font-bold text-slate-900 dark:text-white">Alle Blogartikel</h2>
             <div
                 class="mb-8 flex flex-wrap justify-center gap-2"
                 aria-label="Blogbeiträge nach Kategorie filtern"
