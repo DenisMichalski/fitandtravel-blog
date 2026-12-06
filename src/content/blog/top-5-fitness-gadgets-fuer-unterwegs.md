@@ -83,7 +83,10 @@ Mit einem Set aus mehreren Widerstandsstufen kannst du unter anderem Beine, Rüc
 - ideal für kurze Hotel-Workouts
 - auch für Mobility und Warm-up nutzbar
 
-👉 [Widerstandsbänder bei Amazon ansehen](https://www.amazon.de/dp/B079VHVKLJ?tag=fittravelrepe-21)
+<div class="not-prose my-4">
+  <a href="https://tidd.ly/4e1LJP5" rel="sponsored nofollow noopener" class="inline-block rounded-lg bg-blue-700 px-4 py-3 font-semibold text-white hover:bg-blue-800">Fitnessband bei Decathlon ansehen →</a>
+  <p class="mt-2 text-xs">Werbung · Affiliate-Link</p>
+</div>
 
 **Worauf achten?** Prüfe die Widerstandsstufen und die Verarbeitung. Kontrolliere die Bänder vor dem Training auf Risse und verwende nur sichere Befestigungspunkte.
 
@@ -105,7 +108,10 @@ Der große Vorteil: Durch die erhöhte Griffposition kannst du viele Übungen va
 - Schulter- und Push-Training
 - längere Reisen oder Ferienwohnungen
 
-👉 [AmazeFan Parallettes bei Amazon ansehen](https://www.amazon.de/dp/B0FMXYCR18?tag=fittravelrepe-21)
+<div class="not-prose my-4">
+  <a href="https://www.amazon.de/dp/B0FMXYCR18?tag=fittravelrepe-21" rel="sponsored nofollow noopener" class="inline-block rounded-lg bg-blue-700 px-4 py-3 font-semibold text-white hover:bg-blue-800">AmazeFan Parallettes bei Amazon ansehen →</a>
+  <p class="mt-2 text-xs">Werbung · Affiliate-Link</p>
+</div>
 
 **Worauf achten?** Ein stabiler, rutschfester Stand ist wichtiger als ein besonders kleines Packmaß. Prüfe Abmessungen und Belastbarkeit vor dem Kauf.
 
@@ -158,7 +164,10 @@ Besonders praktisch auf Reisen sind Modelle mit zusätzlichen Fächern. Damit ka
 - auch für Wasser oder andere Getränke nutzbar
 - praktisch für längere Reise- oder Trainingstage
 
-👉 [Reise-Shaker bei Amazon ansehen](https://www.amazon.de/dp/B0CN17WPTX?tag=fittravelrepe-21)
+<div class="not-prose my-4">
+  <a href="https://www.amazon.de/dp/B0CN17WPTX?tag=fittravelrepe-21" rel="sponsored nofollow noopener" class="inline-block rounded-lg bg-blue-700 px-4 py-3 font-semibold text-white hover:bg-blue-800">Reise-Shaker bei Amazon ansehen →</a>
+  <p class="mt-2 text-xs">Werbung · Affiliate-Link</p>
+</div>
 
 **Worauf achten?** Ein dicht schließender Deckel und leicht zu reinigende Einzelteile sind unterwegs besonders praktisch.
 
@@ -180,7 +189,10 @@ Für kurze Cardio-Einheiten oder HIIT kannst du mit wenigen Minuten bereits orde
 - für Warm-up und HIIT geeignet
 - draußen fast überall einsetzbar
 
-👉 [Speed Rope bei Amazon ansehen](https://www.amazon.de/dp/B012G9G7HW?tag=fittravelrepe-21)
+<div class="not-prose my-4">
+  <a href="https://tidd.ly/4zr5xo1" rel="sponsored nofollow noopener" class="inline-block rounded-lg bg-blue-700 px-4 py-3 font-semibold text-white hover:bg-blue-800">Springseil bei Decathlon ansehen →</a>
+  <p class="mt-2 text-xs">Werbung · Affiliate-Link</p>
+</div>
 
 **Worauf achten?** Wähle eine passende oder verstellbare Seillänge und einen geeigneten Trainingsuntergrund.
 
