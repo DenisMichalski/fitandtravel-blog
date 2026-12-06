@@ -65,7 +65,7 @@ In diesem Guide zeige ich dir **5 Fitness-Gadgets für Reisen**, die wenig Platz
 
 Die Übersicht ist eine Orientierung anhand der Eigenschaften der Produktarten, kein standardisierter Produkttest. Für eine kurze Reise mit wenig Gepäck reichen häufig Widerstandsbänder; für ein Training ohne Equipment findest du hier mein [Hotelzimmer-Workout](/blog/hotelworkout/).
 
-> **Werbung / Affiliate-Hinweis:** Die nachfolgenden Amazon-Links sind Affiliate-Links. Bei einem qualifizierten Kauf kann ich eine Provision erhalten. Für dich ändert sich der Preis dadurch nicht. Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.
+> **Werbung / Affiliate-Hinweis:** Die nachfolgenden Produktlinks zu Amazon und Decathlon sind Affiliate-Links. Bei einem qualifizierten Kauf kann ich eine Provision erhalten. Für dich ändert sich der Preis dadurch nicht. Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.
 
 ---
 
@@ -126,7 +126,18 @@ Sie eignet sich nicht nur für Yoga, sondern auch für Mobility, Stretching, Cor
 - für Yoga, Mobility und Bodyweight-Training
 - faltbar und reisetauglicher als klassische Rollmatten
 
-👉 [Faltbare Travel-Yogamatte bei Amazon ansehen](https://www.amazon.de/dp/B07XYY3BHN?tag=fittravelrepe-21)
+### Produktempfehlung: CORENGTH – faltbare Gymnastikmatte, 8 mm
+
+<div class="not-prose my-6 rounded-xl border border-slate-200 p-5 dark:border-slate-700">
+  <p class="font-bold text-lg">CORENGTH Fitnessmatte – Indoor & Outdoor</p>
+  <p class="mt-2 text-sm">Produkt-ID: 8873350 · 120 × 57 cm · 8 mm dick</p>
+  <p class="mt-3">Faltmaß: 30 × 57 × 3,2 cm · Gewicht: 1,4 kg</p>
+  <p class="mt-3"><strong>Pluspunkt:</strong> Flach zusammenfaltbar und für Training drinnen und draußen geeignet.</p>
+  <p class="mt-2"><strong>Einschränkung:</strong> Für kleines Fluggepäck recht breit und schwer; eher für größere Koffer oder Autoreisen geeignet.</p>
+  <p class="mt-3 text-sm">Auswahl anhand der Herstellerangaben, kein persönlicher Produkttest. Aktuellen Preis und Kundenbewertungen findest du beim Händler.</p>
+  <a href="https://tidd.ly/4AamS43" rel="sponsored nofollow noopener" class="mt-4 inline-block rounded-lg bg-blue-700 px-4 py-3 font-semibold text-white hover:bg-blue-800">Bei Decathlon ansehen →</a>
+  <p class="mt-2 text-xs">Werbung · Affiliate-Link</p>
+</div>
 
 **Worauf achten?** Dünne Matten sparen Platz, bieten aber weniger Polsterung auf hartem Boden. Prüfe das tatsächliche Faltmaß.
 
