@@ -5,7 +5,7 @@ updated: "2026-09-19"
 author: "Denis"
 category: "Gear & Essentials"
 summary: "Meine Travel Essentials für entspannteres Reisen: sechs praktische Dinge für Ordnung, Strom, Komfort und Flexibilität unterwegs."
-image: "https://images.pexels.com/photos/1051075/pexels-photo-1051075.jpeg"
+image: "/images/blog/travel-essentials.webp"
 ---
 
 Mit der Zeit habe ich beim Reisen vor allem eines gelernt: **Mehr Gepäck bedeutet nicht automatisch, besser vorbereitet zu sein.**
