@@ -1,7 +1,7 @@
 ---
 title: "Handgepäck-Essentials: 8 Dinge, die auf Reisen wirklich helfen"
 summary: "Diese 8 Handgepäck-Essentials sorgen für mehr Ordnung, Akku, Komfort und Flexibilität – vom Powerbank-Setup bis zu Travel Bottles und Tagesrucksack."
-image: "https://images.pexels.com/photos/7235895/pexels-photo-7235895.jpeg?auto=compress&h=400"
+image: "/images/blog/handgepaeck-essentials.webp"
 date: "2026-05-18"
 updated: "2026-09-19"
 category: "Gear & Essentials"
