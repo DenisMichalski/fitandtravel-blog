@@ -1,7 +1,7 @@
 ---
 title: "5 Fitness-Gadgets für Reisen & Hotelzimmer-Workouts"
 summary: "5 kompakte Fitness-Gadgets für Reisen im Vergleich: Fitnessbänder, Parallettes, Reisematte, Shaker und Springseil – mit Kaufberatung und Hotel-Workout."
-image: "https://images.pexels.com/photos/4379318/pexels-photo-4379318.jpeg?auto=compress&h=400"
+image: "/images/blog/fitness-gadgets-reisen.webp"
 date: "2025-06-09"
 updated: "2026-12-06"
 category: "Gear & Essentials"
