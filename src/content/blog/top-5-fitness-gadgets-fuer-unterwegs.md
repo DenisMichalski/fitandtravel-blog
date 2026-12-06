@@ -18,6 +18,8 @@ In diesem Guide zeige ich dir **5 Fitness-Gadgets für Reisen**, die wenig Platz
 
 ## Fitness-Gadgets für Reisen im Überblick
 
+<div class="hidden md:block overflow-x-auto max-w-full">
+
 | Equipment | Geeignet für | Platzbedarf | Wichtig beim Kauf |
 | --- | --- | --- | --- |
 | Widerstandsbänder | Ganzkörpertraining, Mobility | Sehr gering | Mehrere Widerstandsstufen, robuste Verarbeitung |
@@ -25,6 +27,41 @@ In diesem Guide zeige ich dir **5 Fitness-Gadgets für Reisen**, die wenig Platz
 | Faltbare Reisematte | Mobility, Bodentraining | Mittel | Packmaß, Rutschfestigkeit, Dicke |
 | Shaker | Getränke und Fitness-Ernährung | Gering | Dicht schließender Deckel, leichte Reinigung |
 | Speed Rope | Cardio, HIIT | Sehr gering | Einstellbare Länge, geeigneter Untergrund |
+
+</div>
+
+<div class="grid gap-3 md:hidden">
+<div class="rounded-xl border border-slate-200 p-4 dark:border-slate-700">
+<strong>Widerstandsbänder</strong><br>
+<strong>Geeignet für:</strong> Ganzkörpertraining, Mobility<br>
+<strong>Platzbedarf:</strong> Sehr gering<br>
+<strong>Wichtig beim Kauf:</strong> Mehrere Widerstandsstufen, robuste Verarbeitung
+</div>
+<div class="rounded-xl border border-slate-200 p-4 dark:border-slate-700">
+<strong>Parallettes</strong><br>
+<strong>Geeignet für:</strong> Liegestütze, Calisthenics<br>
+<strong>Platzbedarf:</strong> Mittel<br>
+<strong>Wichtig beim Kauf:</strong> Rutschfeste Füße, stabiler Stand
+</div>
+<div class="rounded-xl border border-slate-200 p-4 dark:border-slate-700">
+<strong>Faltbare Reisematte</strong><br>
+<strong>Geeignet für:</strong> Mobility, Bodentraining<br>
+<strong>Platzbedarf:</strong> Mittel<br>
+<strong>Wichtig beim Kauf:</strong> Packmaß, Rutschfestigkeit, Dicke
+</div>
+<div class="rounded-xl border border-slate-200 p-4 dark:border-slate-700">
+<strong>Shaker</strong><br>
+<strong>Geeignet für:</strong> Getränke und Fitness-Ernährung<br>
+<strong>Platzbedarf:</strong> Gering<br>
+<strong>Wichtig beim Kauf:</strong> Dicht schließender Deckel, leichte Reinigung
+</div>
+<div class="rounded-xl border border-slate-200 p-4 dark:border-slate-700">
+<strong>Speed Rope</strong><br>
+<strong>Geeignet für:</strong> Cardio, HIIT<br>
+<strong>Platzbedarf:</strong> Sehr gering<br>
+<strong>Wichtig beim Kauf:</strong> Einstellbare Länge, geeigneter Untergrund
+</div>
+</div>
 
 Die Übersicht ist eine Orientierung anhand der Eigenschaften der Produktarten, kein standardisierter Produkttest. Für eine kurze Reise mit wenig Gepäck reichen häufig Widerstandsbänder; für ein Training ohne Equipment findest du hier mein [Hotelzimmer-Workout](/blog/hotelworkout/).
 
